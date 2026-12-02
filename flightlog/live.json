@@ -1,6 +1,6 @@
 {
  "contrib": {
-  "last_day": "2026-11-30",
+  "last_day": "2026-12-02",
   "total": 1399,
   "week0": "2025-11-30",
   "weeks": [
@@ -60,9 +60,9 @@
   ]
  },
  "dodge": {
-  "day": "2026-11-30",
-  "u1": 471,
-  "u5": 11856
+  "day": "2026-12-01",
+  "u1": 470,
+  "u5": 12144
  },
  "repos": {
   "https://github.com/GautamTalksDev/AEGIS": {
